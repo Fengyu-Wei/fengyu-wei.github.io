@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fengyu Wei — Data Science undergraduate at XJTLU, working on AI agents, reliable systems, and machine learning.">
+  <meta name="theme-color" content="#101010">
+  <title>Fengyu Wei | Personal website</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/Outfit-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./translations.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipContent">Skip to content</a>
+  <header class="header">
+    <div class="header-inner container">
+      <a class="wordmark" href="#home" aria-label="Fengyu Wei, home" data-i18n-aria="homeLabel">Fengyu Wei<span>.</span></a>
+      <nav id="navigation" class="navigation" aria-label="Main navigation" data-i18n-aria="mainNavigation">
+        <a href="#research" data-i18n="researchNav">Research</a><a href="#experience" data-i18n="experienceNav">Experience</a><a href="#about" data-i18n="aboutNav">About</a>
+        <a class="button button-primary nav-contact" href="#contact" data-i18n="contactNav">Contact</a>
+      </nav>
+      <div class="header-controls">
+        <div class="language-switch" role="group" aria-label="Language" data-i18n-aria="languageLabel" hidden>
+          <button class="language-button" type="button" lang="en" data-language="en" aria-pressed="true" aria-label="Switch to English" data-i18n-aria="useEnglish">EN</button>
+          <button class="language-button" type="button" lang="zh-CN" data-language="zh" aria-pressed="false" aria-label="Switch to Chinese" data-i18n-aria="useChinese">中文</button>
+        </div>
+        <button class="menu-toggle icon-button" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation menu" hidden>
+          <svg class="menu-bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          <svg class="menu-cross" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">
+          <span lang="en">Fengyu Wei<span class="name-accent" aria-hidden="true">.</span></span>
+          <span class="hero-name-zh" lang="zh-CN">魏枫煜</span>
+        </h1>
+        <p class="hero-description" data-i18n="intro">Data Science undergraduate at XJTLU, researching how AI systems learn, use tools, and stay reliable.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#research" data-i18n="exploreResearch">Explore research</a><a class="button button-outline" href="#contact" data-i18n="getInTouch">Get in touch</a></div>
+        <div class="affiliation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 9 9-6 9 6M4 10h16M5 20V11m5 9v-9m4 9v-9m5 9v-9M3 21h18"></path></svg><div><p data-i18n="university">Xi’an Jiaotong-Liverpool University</p><span data-i18n="location">Suzhou, China</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </section>
+
+    <section id="research" class="research section container" aria-labelledby="research-title">
+      <div class="section-heading"><h2 id="research-title" data-i18n="selectedResearch">Selected research</h2><p data-i18n="reviewNote">All manuscripts are currently under double-blind review.</p></div>
+      <div class="research-tools" hidden>
+        <div class="filters" role="group" aria-label="Filter research projects" data-i18n-aria="filterLabel">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true" data-i18n="filterAll">All research</button>
+          <button type="button" class="filter" data-filter="agents" aria-pressed="false" data-i18n="filterAgents">AI agents</button>
+          <button type="button" class="filter" data-filter="systems" aria-pressed="false" data-i18n="filterSystems">ML &amp; systems</button>
+        </div>
+        <p id="result-count" class="result-count" aria-live="polite" aria-atomic="true">5 projects</p>
+      </div>
+      <div class="research-grid">
+        <article id="research-auditing" class="research-card featured" data-group="agents">
+          <p class="card-category" data-i18n="agentReliability">Agent reliability</p><h3 data-i18n="auditTitle">Auditing agent-generated data cleaning</h3>
+          <p class="card-description" data-i18n="auditDescription">Tracing error policies and replaying cleaning workflows with PRA.</p>
+          <p class="submission"><span lang="en">PAKDD</span> <span class="submission-status" data-i18n="underReview">Under review</span></p>
+          <p class="card-date" data-i18n="auditDate">Oct–Nov 2026</p>
+          <details><summary class="button button-outline" data-i18n="readDetails">Read details</summary><div class="research-details"><p data-i18n="auditDetail1">I developed PRA to trace error policies and replay cleaning workflows.</p><p data-i18n="auditDetail2">Across 265 archived workflows, final erasure events fell from 2,080 to 155 while preserving all measured successful numeric conversions.</p></div></details>
+        </article>
+        <article id="research-memory" class="research-card" data-group="agents">
+          <p class="card-category" data-i18n="agentMemory">Agent memory</p><h3 data-i18n="memoryTitle">Shared experience for web agents</h3>
+          <p class="card-description" data-i18n="memoryDescription">Studying retrieval quality and template reuse in shared memory.</p>
+          <p class="submission"><span lang="en">ICLR</span> <span class="submission-status" data-i18n="underReview">Under review</span></p>
+          <p class="card-date" data-i18n="mayOctober">May–Oct 2026</p>
+          <details><summary class="button button-outline" data-i18n="readDetails">Read details</summary><div class="research-details"><p data-i18n="memoryDetail1">I designed shared memory with trajectory filtering, compression, and VAE-based retrieval.</p><p data-i18n="memoryDetail2">Frozen-pool WebArena evaluations and task-template exclusion helped isolate retrieval quality and template reuse.</p></div></details>
+        </article>
+        <article id="research-inference" class="research-card" data-group="systems">
+          <p class="card-category" data-i18n="llmSystems">LLM systems</p><h3 data-i18n="inferenceTitle">Tool-schema layout and inference costs</h3>
+          <p class="card-description" data-i18n="inferenceDescription">Measuring the trade-off between prefix reuse and generation costs.</p>
+          <p class="submission"><span lang="en">MLSys</span> <span class="submission-status" data-i18n="underReview">Under review</span></p>
+          <p class="card-date" data-i18n="augustNovember">Aug–Nov 2026</p>
+          <details><summary class="button button-outline" data-i18n="readDetails">Read details</summary><div class="research-details"><p data-i18n="inferenceDetail1">I evaluated tool-schema layouts in llama.cpp across Qwen and Llama deployments.</p><p data-i18n="inferenceDetail2">On constructed state goals, fixed schemas took 6–34% longer despite cache reuse, as generation costs outweighed prefill savings.</p></div></details>
+        </article>
+        <article id="research-grokking" class="research-card" data-group="systems">
+          <p class="card-category" data-i18n="machineLearning">Machine learning</p><h3 data-i18n="grokkingTitle">Training history and grokking</h3>
+          <p class="card-description" data-i18n="grokkingDescription">Connecting training coverage, learned circuits, and generalization.</p>
+          <p class="submission"><span lang="en">ICLR</span> <span class="submission-status" data-i18n="underReview">Under review</span></p>
+          <p class="card-date" data-i18n="mayOctober">May–Oct 2026</p>
+          <details><summary class="button button-outline" data-i18n="readDetails">Read details</summary><div class="research-details"><p data-i18n="grokkingDetail1">I studied training coverage and history in modular-arithmetic transformers.</p><p data-i18n="grokkingDetail2">Data injection, support reduction, Fourier analysis, and matched interventions connected learned circuits with generalization.</p></div></details>
+        </article>
+        <article id="research-explanations" class="research-card wide" data-group="systems">
+          <p class="card-category" data-i18n="explainableAI">Explainable AI</p><h3 data-i18n="explanationsTitle">Logical frameworks for faithful explanations</h3>
+          <p class="card-description" data-i18n="explanationsDescription">Checking sufficiency and compression loss across model explanations.</p>
+          <p class="submission"><span lang="en">Knowledge-Based Systems (KBS)</span> <span class="submission-status" data-i18n="underReview">Under review</span></p>
+          <p class="card-date" data-i18n="decemberAugust">Dec 2025–Aug 2026</p>
+          <details><summary class="button button-outline" data-i18n="readDetails">Read details</summary><div class="research-details"><p data-i18n="explanationsDetail1">I developed a translation–projection framework for tree, linear, and ReLU explanations, with sufficiency checks and compression-loss bounds.</p><p data-i18n="explanationsDetail2">I evaluated compression and reuse across 14 binary tasks and 280 trees.</p></div></details>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-rail container" aria-labelledby="experience-title">
+      <h2 id="experience-title" data-i18n="experienceTitle">Experience</h2>
+      <div class="timeline">
+        <article class="experience-card">
+          <div class="entry-heading"><h3 data-i18n="internTitle">AI / Agent Development Intern</h3><p class="date-label" data-i18n="internDate">Jun–Sep 2026</p></div>
+          <p class="entry-subtitle" data-i18n="internCompany">Jiarui Technology · Shanghai, China</p>
+          <p data-i18n="internDescription">Built RAG-based knowledge agents and tool-calling pipelines for a financial client with Python, LangChain, LangGraph, and Qwen APIs.</p>
+          <div class="outcomes"><div><span data-i18n="dataQueries">Data queries</span><p data-i18n="queryOutcome">20+ min to under 3 min</p></div><div><span data-i18n="formFilling">Form filling</span><p data-i18n="formOutcome">A full day to 30 min</p></div></div>
+        </article>
+        <article class="experience-card">
+          <div class="entry-heading"><h3 data-i18n="societyWebsite">InfoCo Computer Society website</h3><p class="date-label" data-i18n="websiteDate">Jan 2026–Present</p></div>
+          <p data-i18n="websiteDescription">Responsive front-end pages for events, members and resources, with Flask endpoints for registration and membership.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section section-rail container" aria-labelledby="about-title">
+      <h2 id="about-title" data-i18n="aboutTitle">About me</h2>
+      <div class="about-grid">
+        <div class="about-card"><h3 data-i18n="education">Education</h3><p class="about-school" data-i18n="university">Xi’an Jiaotong-Liverpool University</p><p data-i18n="degree">B.Eng, Data Science and Big Data Technology</p><div class="education-meta"><span data-i18n="educationDate">2024–Present</span><span>GPA 3.75 / 4.00</span></div></div>
+        <div class="about-card"><h3 data-i18n="toolkit">Technical toolkit</h3><p>Python · C/C++ · Java · SQL · JavaScript</p><p>Git · Linux · Docker · LangChain · LangGraph</p></div>
+        <div class="about-card about-community">
+          <div class="community-content">
+            <h3 data-i18n="community">Community</h3><p class="community-name" data-i18n="societyName">InfoCo Computer Society</p>
+            <ul class="community-roles">
+              <li><span class="role-period" data-i18n="year2026">2026–2027 academic year</span><p data-i18n="taicangVP">Vice President · Taicang Campus</p></li>
+              <li><span class="role-period" data-i18n="year2025">2025–2026 academic year</span><p data-i18n="taicangFounder">Founder &amp; President · Taicang Campus</p><p data-i18n="sipLeadership">Vice President &amp; Head of Activities · SIP Campus</p></li>
+            </ul>
+          </div>
+          <div><h3 data-i18n="recognition">Recognition</h3><p data-i18n="award">Blue Bridge Cup · Third Prize, Jiangsu Division, 2025</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container"><h2 id="contact-title" data-i18n="contactTitle">Let’s talk about what’s next.</h2><p class="contact-intro" data-i18n="contactIntro">AI agents, reliable systems, or a good research question.</p>
+        <div class="contact-actions"><a class="button button-primary" href="https://github.com/Fengyu-Wei" target="_blank" rel="noopener noreferrer">GitHub</a></div><footer class="footer"><p>Fengyu Wei</p><a href="#home" data-i18n="backToTop">Back to top</a></footer>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="research-dialog" class="research-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-status">
+    <form method="dialog" class="dialog-top"><p id="dialog-status" class="submission"></p><button type="submit" class="icon-button" aria-label="Close research details" autofocus data-i18n-aria="closeResearch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"></path></svg></button></form>
+    <h2 id="dialog-title"></h2><p class="dialog-meta"></p><div class="dialog-body"></div>
+    <form method="dialog" class="dialog-bottom"><button class="button button-primary" type="submit" data-i18n="close">Close</button></form>
+  </dialog>
+</body>
+</html>
